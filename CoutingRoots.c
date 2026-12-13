@@ -8,9 +8,9 @@
 * between Gram points BEGIN and END. The program establishes the			   *
 * existence of a zero with complete certainty, and thus produces a lower	   *
 * bound on the number of zeros i n the search range. There i s the			   *
-* possibilit y that a zero w i l l be missed i n the case where |Z(t)| is      *
+* possibilit y that a zero will be missed i n the case where |Z(t)| is         *
 * less than the error tolerance, and hence the sign of Z(t) cannot be		   *
-* determined with certainty. In these situations, a warning i s written		   *
+* determined with certainty. In these situations, a warning is written		   *
 * to the RESULTFILE indicating that the questionable region should be		   *
 * examined with more accuracy.												   *
 *																			   *
@@ -26,10 +26,10 @@
 #define END 12193873									   /* final Gram point*/
 #define RESULTFILE "results.txt "					/* output file for results*/
 
-long double Z(long double, int);		   /* Riemann-Siegel Z(t) function*/
-long double gram(int);					   /* Gram point location function*/
-int gramblock(int, int, FILE*);			 /* Gram block root count function*/
-int even(int);									  /* -1,+1 parity function*/
+long double Z(long double, int);			   /* Riemann-Siegel Z(t) function*/
+long double gram(int);					       /* Gram point location function*/
+int gramblock(int, int, FILE*);			     /* Gram block root count function*/
+int even(int);									      /* -1,+1 parity function*/
 int cr_main()
 {
 	FILE* results_file = NULL;					   /* output file for results */
@@ -37,15 +37,15 @@ int cr_main()
 	int gpt_indx;							   /* index of current Gram point */
 	int tot_roots;											  /* root counter */
 	
-	int gblock_start;/* current Gram block lower index */
-	int gblock_end;/* current Gram block upper index */
-	int gblock_roots;/* roots in current Gram block */
-	int tot_gblocks;/* tota l Gram blocks found */
-	int tot_gblock_roots;/* tota l Gram block roots found */
-	int l_gblock_start;/* longest Gram block lef t index */
-	int l_gblock_end;/* longest Gram block right index */
+	int gblock_start;						/* current Gram block lower index */
+	int gblock_end;							/* current Gram block upper index */
+	int gblock_roots;						   /* roots in current Gram block */
+	int tot_gblocks;							  /* tota l Gram blocks found */
+	int tot_gblock_roots;					  /* total Gram block roots found */
+	int l_gblock_start;					    /* longest Gram block lef t index */
+	int l_gblock_end;						/* longest Gram block right index */
 	
-	gpt_indx = BEGIN; /* initializations */
+	gpt_indx = BEGIN;					    			   /* initializations */
 	gpt_final = END; 
 	tot_roots = 0; 
 	gblock_roots = 0; 
@@ -89,7 +89,8 @@ int cr_main()
 						/* is longest so far */
 			}
 		if (gpt_indx % 1000 == 0)	/* write progress */
-			printf("%d roots located to Gram point %d\n", tot_roots, gpt_indx); 	/* message to screen */
+			printf("%d roots located to Gram point %d\n", 
+				tot_roots, gpt_indx); 	/* message to screen */
 	}
 	fprintf(results_file, "Number of roots to " /* write results to */
 		" Gram point N = %d is %d\n", /* output file : */

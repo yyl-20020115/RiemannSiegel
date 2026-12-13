@@ -195,7 +195,7 @@ long double Z(long double t, int n)
 	/* summation index for Z(t) function */
 	/* summation index for remainder term */
 	/* integer part of sqrt(t/(2.0*pi)) */
-	const long double pi = 3.1415926535897932385L; /* i n i t i a l i z a t i o n s . . . */
+	const long double pi = 3.1415926535897932385L; /* initializations . . . */
 	ZZ = 0.0L; /* */
 	R = 0.0L; /* */
 	j = 1; /* */
@@ -222,12 +222,12 @@ long double Z(long double t, int n)
 	R = even(N - 1) * powl(2.0L * pi / t, 0.25L) * R; /* */
 	return(ZZ + R);
 }
-/***********************************************
-* *
-* Function which searches for the expected number of roots between Gram *
-* points n and m. Warnings of possible missed roots along with the *
-* Gram block are written to outfil e f o r further analysis *
-* */
+/******************************************************************************
+*                                                                             *
+* Function which searches for the expected number of roots between Gram       *
+* points n and m. Warnings of possible missed roots along with the            *
+* Gram block are written to outfil e f o r further analysis                   *
+******************************************************************************/
 int gramblock(int n, int m, FILE* outfile)
 {
 	int num; /* root counter */
@@ -288,7 +288,7 @@ int gramblock(int n, int m, FILE* outfile)
 	}
 	p = 1;
 	/* next Gram point */
-	/* reset partitio n */
+	/* reset partition */
 	/* size. . .*/
 	while (num < (m - n))
 	{ /* if no. roots still */
@@ -325,7 +325,7 @@ int gramblock(int n, int m, FILE* outfile)
 					Z(gp2, 4) /* points.. . */
 					< -0.053L / powl(gp2, 1.25L)) /* */
 					++num; /* if the signs */
-				else if (Z(gp1, 4) /* differ , increment */
+				else if (Z(gp1, 4) /* differ, increment */
 					< -0.053L / powl(gp1, 1.25L) /* the root count... */
 					&& /* */
 					Z(gp2, 4) /* */
@@ -347,7 +347,7 @@ int gramblock(int n, int m, FILE* outfile)
 	}
 	/* next partition pt. */
 	/* next Gram point */
-	/* break if partitio n */
+	/* break if partition */
 	/* depth getting too */
 	/* deep */
 	/* if unable to find */
