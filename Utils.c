@@ -1,18 +1,18 @@
 #include <math.h>
-#include <cstdio>
+#include <stdio.h>
 /*************************************************************************
-* *
-* function which returns -1 i f argument i s odd and +1 i f argument i s even*
-* *
-******************************************/
+*																		 *
+* function which returns -1 if argument is odd and +1 if argument is even*
+*																		 *
+*************************************************************************/
 int even(int n)
 {
 	return (n % 2 == 0) ? 1 : -1;
 }
 /*************************************************************************
-* *
-* Approximation to theta(t)=Im{log[Pi(it/2-3/4)]}-t/2*log(pi) *
-* *
+*																		 *
+* Approximation to theta(t)=Im{log[Pi(it/2-3/4)]}-t/2*log(pi)			 *
+*																		 *
 *************************************************************************/
 long double theta(long double t)
 {
@@ -21,11 +21,11 @@ long double theta(long double t)
 		+ 1.0L / 48.0L / t + 7.0L / 5760.0L / t / t / t);
 }
 
-long double gram(int n)
 /*************************************************************************
-* *
-* Function which locates n~th Gram point using Newton's Method. *
+*																		 *
+* Function which locates n~th Gram point using Newton's Method.			 *
 *************************************************************************/
+long double gram(int n)
 {
 	long double t_n; /* n~th approximation */
 	long double t_nl; /* (n+l)~st approx. */
@@ -37,15 +37,14 @@ long double gram(int n)
 		t_n = t_nl;
 		t_nl = t_n - (t_n * log(t_n / pi / 2.0L) / 2.0L - t_n / 2.0L -
 			pi / 8.0L + 1.0L / t_n / 48.0L + 7.0L / 5760.0L / (t_n * t_n * t_n) -
-			((long double)n) * pi)
-			/ (log(t_n / pi / 2.0L) / 2.0L - 1.0L / (t_n * t_n) / 48.0L -
+			((long double)n) * pi) / (log(t_n / pi / 2.0L) / 2.0L - 1.0L / (t_n * t_n) / 48.0L -
 				7.0L / 1920.0L / (t_n * t_n * t_n * t_n));
 	}
 	return(t_nl);
 }
 /*************************************************************************
-* Coefficients of remainder terms; n can range from 0 to 4. *
-**********************************/
+* Coefficients of remainder terms; n can range from 0 to 4.				 *
+*************************************************************************/
 long double C(int n, long double z)
 {
 	if (n == 0)
@@ -174,18 +173,18 @@ long double C(int n, long double z)
 }
 
 /*************************************************************************
-* *
+*																		 *
 * The Z(t) function from the Riemann-Siegel formula. This functions takes*
-* an additional integer argument which i s the number of terms to use i n *
-* the remainder. This integer argument can vary from 0 to 4 which *
-* corresponds to the f i r s t through f i f t h remainder terms. *
-* *
-*************************************************/
+* an additional integer argument which i s the number of terms to use in *
+* the remainder. This integer argument can vary from 0 to 4 which		 *
+* corresponds to the first through fifth remainder terms.				 *
+*																		 *
+*************************************************************************/
 long double Z(long double t, int n)
 {
 	long double ZZ; /* the result */
 	long double tt; /* theta(t) */
-	long double p; /* fractiona l part of sqrt(t/(2.0*pi))*/
+	long double p; /* fractional part of sqrt(t/(2.0*pi))*/
 	long double theta(long double); /* theta function */
 	long double C(int, long double); /* coefficient of (2*pi/t)"(k*0.5) */
 	long double R; /* remainder term */
@@ -193,17 +192,17 @@ long double Z(long double t, int n)
 	int j;
 	int k;
 	int N;
-	/* summation index f o r Z(t) function */
-	/* summation index f o r remainder term */
+	/* summation index for Z(t) function */
+	/* summation index for remainder term */
 	/* integer part of sqrt(t/(2.0*pi)) */
 	const long double pi = 3.1415926535897932385L; /* i n i t i a l i z a t i o n s . . . */
 	ZZ = 0.0L; /* */
 	R = 0.0L; /* */
 	j = 1; /* */
 	k = 0; /* */
-	N = sqrtl(t / (2.0L * pi)); /* */
-	p = sqrtl(t / (2.0L * pi)) - N; /* */
-	tt = theta(t); /*
+	N = (int)sqrtl(t / (2.0L * pi)); /* */
+	p = (int)sqrtl(t / (2.0L * pi)) - N; /* */
+	tt = theta(t); 
 	while (j <= N) /* add up terms of */
 	{ /* main series.. . */
 		ZZ = ZZ + 1.0L / sqrtl((long double)j) /* */
@@ -225,7 +224,7 @@ long double Z(long double t, int n)
 }
 /***********************************************
 * *
-* Function which searches f o r the expected number of roots between Gram *
+* Function which searches for the expected number of roots between Gram *
 * points n and m. Warnings of possible missed roots along with the *
 * Gram block are written to outfil e f o r further analysis *
 * */
@@ -255,14 +254,14 @@ int gramblock(int n, int m, FILE* outfile)
 			k = 0;
 			while (k <= (p - 1))
 			{
-				/* for each Gram p t . */
+				/* for each Gram pt . */
 				/* except the last . . . */
 				/* step through */
 				/* successive */
-				/* partitio n points...*/
+				/* partition points...*/
 				gp1 = gp2; /* determine */
 				/* coordinates of */
-				gp2 = gram(j) /* adjacent partitio n */
+				gp2 = gram(j) /* adjacent partition */
 					* (1.0L - ((long double)(k + 1)) /* points.. . */
 						/ ((long double)p)) /* */
 					+ /* */
@@ -270,11 +269,11 @@ int gramblock(int n, int m, FILE* outfile)
 					* ((long double)(k + 1)) /* */
 					/ ((long double)p); /* */
 				if (Z(gp1, 1) /* roughly evaluate */
-	> 0.053L / powl(gp1, 1.25L) /* Z(t) at adjacent */
-					&& /* partitio n points. . .*/
+					> 0.053L / powl(gp1, 1.25L) /* Z(t) at adjacent */
+					&& /* partition points. . .*/
 					Z(gp2, 1) /* */
-					< -0.053L / powl(gp2, 1.25L)) /* i f the signs */
-					++num; /* diffe r increment */
+					< -0.053L / powl(gp2, 1.25L)) /* if the signs */
+					++num; /* differ increment */
 				else if (Z(gp1, 1) /* the root count... */
 					< -0.053L / powl(gp1, 1.25L) /* */
 					&& /* */
@@ -283,7 +282,7 @@ int gramblock(int n, int m, FILE* outfile)
 					++num; /* */
 				++k;
 			}
-			/* next partitio n p t . */
+			/* next partition pt . */
 			++j;
 		}
 	}
@@ -307,13 +306,13 @@ int gramblock(int n, int m, FILE* outfile)
 			while (k <= (p - 1))
 			{
 				gp1 = gp2;
-				/* f o r each Gram p t . */
-				/* except the l a s t . . . */
+				/* for each Gram p t . */
+				/* except the last . . . */
 				/* step through */
 				/* successive */
-				/* partitio n points...* /
+				/* partition points...* /
 				/* determine */
-				gp2 = gram(j) /* adjacent partitio n */
+				gp2 = gram(j) /* adjacent partition */
 					* (1.0L - ((long double)(k + 1)) /* points.. . */
 						/ ((long double)p)) /* */
 					+ /* */
@@ -321,11 +320,11 @@ int gramblock(int n, int m, FILE* outfile)
 					* ((long double)(k + 1)) /* */
 					/ ((long double)p); /* */
 				if (Z(gp1, 4) /* accurately */
-	> 0.053L / powl(gp1, 1.25L) /* evaluate Z(t) at */
-					&& /* adjacent partitio n */
+					> 0.053L / powl(gp1, 1.25L) /* evaluate Z(t) at */
+					&& /* adjacent partition */
 					Z(gp2, 4) /* points.. . */
 					< -0.053L / powl(gp2, 1.25L)) /* */
-					++num; /* i f the signs */
+					++num; /* if the signs */
 				else if (Z(gp1, 4) /* differ , increment */
 					< -0.053L / powl(gp1, 1.25L) /* the root count... */
 					&& /* */
@@ -341,22 +340,20 @@ int gramblock(int n, int m, FILE* outfile)
 	if (num < (m - n))
 	{
 		fprintf(outfile,
-			"Partitio n depth reached i n "
+			"Partitio n depth reached in "
 			"11 Gram block[%d,%d], \n"
-			" possible violatio n of"
+			" possible violation of"
 			" Rossers rule\n", n, m);
 	}
-	/* next partitio n p t . */
+	/* next partition pt. */
 	/* next Gram point */
-	/* break i f partitio n */
+	/* break if partitio n */
 	/* depth getting too */
 	/* deep */
-	/* i f unable to fin d */
+	/* if unable to find */
 	/* expected number of */
 	/* roots, write */
 	/* warning to output */
-	/* f i l e */
-	/* */
-	/* */
-	return(num);
+	/* file */
+	return (num);
 }

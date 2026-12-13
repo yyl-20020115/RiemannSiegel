@@ -139,11 +139,11 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="CoutingRoots.cpp" />
-    <ClCompile Include="RiemannSiegel.cpp" />
-    <ClCompile Include="SimpleEvaluation.cpp" />
-    <ClCompile Include="TuringMethod.cpp" />
-    <ClCompile Include="Utils.cpp" />
+    <ClCompile Include="CoutingRoots.c" />
+    <ClCompile Include="RiemannSiegel.c" />
+    <ClCompile Include="SimpleEvaluation.c" />
+    <ClCompile Include="TuringMethod.c" />
+    <ClCompile Include="Utils.c" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

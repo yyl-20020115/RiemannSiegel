@@ -15,19 +15,19 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="RiemannSiegel.cpp">
+    <ClCompile Include="RiemannSiegel.c">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="TuringMethod.cpp">
+    <ClCompile Include="TuringMethod.c">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="CoutingRoots.cpp">
+    <ClCompile Include="CoutingRoots.c">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="Utils.cpp">
+    <ClCompile Include="Utils.c">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="SimpleEvaluation.cpp">
+    <ClCompile Include="SimpleEvaluation.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
