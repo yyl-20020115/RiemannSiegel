@@ -1354,3 +1354,986 @@ Partitio n depth reached in 11 Gram block[388740,388743],
  possible violation of Rossers rule
 Partitio n depth reached in 11 Gram block[389134,389136], 
  possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[389818,389822], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[389840,389842], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[389964,389966], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[390650,390652], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[391126,391128], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[394325,394327], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[395151,395153], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[395785,395788], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[396199,396204], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[396361,396363], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[397592,397595], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[397821,397824], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[398280,398282], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[398721,398724], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[398850,398852], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[398908,398910], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[399368,399370], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[400522,400524], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[401409,401411], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[402727,402729], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[402781,402783], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[403493,403495], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[403517,403520], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[404067,404069], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[404399,404401], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[406558,406561], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[406595,406598], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[406958,406961], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[407324,407326], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[407802,407804], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[410613,410615], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[410827,410830], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[411065,411067], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[411153,411155], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[411791,411793], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[411859,411861], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[411925,411928], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[412565,412567], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[413105,413107], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[413606,413609], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[414642,414644], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[416172,416174], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[416298,416300], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[416458,416461], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[416795,416798], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[419615,419618], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[420145,420147], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[420889,420891], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[421773,421775], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[424056,424059], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[424562,424564], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[425610,425612], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[426410,426412], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[426448,426450], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[428291,428293], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[428679,428681], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[428871,428873], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[429943,429945], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[430197,430199], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[431423,431425], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[433763,433766], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[433930,433932], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[433959,433962], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[433976,433978], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[434262,434264], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[434416,434418], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[435029,435033], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[435184,435186], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[435214,435216], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[436092,436094], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[437597,437600], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[438070,438073], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[438570,438573], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[439805,439807], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[439817,439819], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[439823,439825], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[440055,440057], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[442048,442051], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[443074,443076], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[443194,443196], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[445542,445544], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[446183,446185], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[446215,446217], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[446575,446577], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[446687,446689], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[446907,446909], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[446927,446929], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[447441,447443], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[447727,447729], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[447981,447983], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[448099,448101], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[449161,449163], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[449715,449718], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[450019,450021], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[451260,451263], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[452314,452316], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[452922,452926], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[453014,453016], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[453168,453170], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[453590,453592], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[454083,454086], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[455256,455261], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[455407,455410], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[456131,456133], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[456347,456349], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[457061,457063], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[457169,457171], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[457235,457237], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[457901,457903], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[458291,458293], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[459001,459003], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[459401,459403], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[460272,460274], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[460478,460480], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[462252,462256], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[462262,462264], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[462924,462928], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[463486,463488], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[463548,463550], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[464464,464467], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[465369,465371], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[465685,465687], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[467161,467163], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[467283,467285], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[467337,467339], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[467405,467407], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[467623,467625], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[468396,468399], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[469970,469972], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[470264,470266], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[472246,472250], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[474778,474781], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[474947,474949], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[475650,475653], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[475941,475943], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[476911,476914], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[477596,477599], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[479360,479363], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[479500,479502], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[479684,479686], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[480162,480164], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[480266,480269], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[480608,480610], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[480822,480824], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[481532,481534], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[481628,481630], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[484285,484287], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[484807,484809], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[484837,484839], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[484853,484855], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[485681,485683], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[485887,485889], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[486497,486499], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[486733,486735], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[487483,487485], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[489034,489036], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[489174,489176], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[491038,491040], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[491628,491630], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[491778,491780], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[492176,492178], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[494187,494189], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[494739,494741], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[494799,494801], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[495783,495785], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[496110,496114], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[496299,496301], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[496313,496315], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[499602,499605], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[499820,499823], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[500634,500636], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[500944,500947], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[501158,501161], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[504069,504071], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[504447,504450], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[504789,504791], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[504881,504883], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[505343,505345], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[505463,505465], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[506243,506245], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[507922,507925], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[508057,508060], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[509654,509656], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[510568,510571], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[513857,513859], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[513941,513943], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[514292,514295], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[514775,514779], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[515153,515155], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[515213,515215], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[515719,515721], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[517926,517928], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[518758,518760], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[519644,519646], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[519844,519846], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[519860,519862], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[519876,519878], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[520220,520222], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[520616,520618], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[520686,520688], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[520906,520908], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[521210,521212], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[521556,521558], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[521822,521825], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[524131,524134], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[524941,524943], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[526281,526285], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[527999,528002], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[529179,529182], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[529236,529238], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[530596,530598], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[530740,530743], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[531166,531170], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[531212,531215], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[531274,531276], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[532046,532049], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[533175,533177], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[533901,533903], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[534275,534277], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[535141,535143], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[535389,535391], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[535499,535501], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[535651,535653], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[536441,536443], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[536759,536761], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[536859,536861], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[538258,538260], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[539132,539134], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[541757,541760], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[543655,543657], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[544565,544567], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[544999,545001], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[545197,545201], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[545207,545209], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[545271,545273], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[545695,545697], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[547043,547045], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[547385,547387], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[548247,548250], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[548718,548721], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[548928,548930], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[548973,548976], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[549223,549226], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[549330,549334], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[549450,549454], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[550108,550110], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[550248,550250], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[550644,550646], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[550874,550876], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[551059,551062], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[551810,551812], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[553679,553681], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[554603,554606], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[554615,554617], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[554661,554663], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[555061,555063], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[555457,555460], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[555987,555989], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[556179,556181], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[556981,556983], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[557677,557679], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[559648,559650], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[560374,560376], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[560684,560686], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[562366,562368], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[564431,564433], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[564638,564641], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[564839,564841], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[566137,566139], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[566325,566327], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[566899,566901], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[569082,569084], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[570344,570347], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[570362,570365], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[570557,570562], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[570907,570910], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[576587,576590], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[576717,576719], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[576838,576841], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[577297,577299], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[577493,577496], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[579670,579672], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[580008,580010], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[580350,580352], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[580457,580460], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[581130,581132], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[581132,581134], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[582856,582858], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[582980,582982], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[586413,586415], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[587019,587021], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[588417,588419], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[591334,591336], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[591424,591426], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[591483,591486], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[592042,592046], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[592263,592267], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[592598,592601], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[595411,595414], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[596559,596561], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[597739,597741], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[598643,598646], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[599071,599073], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[599243,599245], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[599729,599731], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[600912,600914], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[601463,601466], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[601692,601694], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[602376,602379], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[603410,603413], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[603632,603634], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[604146,604148], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[604360,604363], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[604802,604804], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[604840,604842], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[605632,605635], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[607109,607112], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[607946,607949], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[608909,608911], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[609283,609285], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[609811,609814], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[612249,612252], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[612324,612327], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[612762,612764], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[613010,613012], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[613427,613430], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[615552,615556], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[616218,616220], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[618321,618323], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[618635,618637], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[618872,618875], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[618885,618887], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[620449,620451], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[621327,621329], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[624476,624478], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[625352,625354], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[625444,625446], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[625896,625899], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[626244,626246], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[626574,626578], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[626850,626852], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[629511,629513], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[630355,630357], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[630451,630454], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[631151,631153], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[631583,631585], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[631933,631935], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[634552,634555], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[636686,636688], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[640135,640137], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[640739,640741], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[640805,640807], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[641164,641167], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[641237,641239], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[641691,641693], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[642577,642580], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[643209,643211], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[643743,643745], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[646018,646020], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[646152,646154], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[646419,646422], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[646978,646981], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[647126,647128], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[648400,648402], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[651228,651231], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[651660,651663], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[651675,651677], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[652247,652249], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[652317,652319], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[652692,652695], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[653431,653433], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[653871,653873], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[654558,654561], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[657032,657034], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[657324,657326], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[657528,657530], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[657624,657626], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[657716,657718], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[657863,657866], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[657886,657888], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[658584,658586], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[659048,659050], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[659766,659768], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[660359,660363], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[664425,664427], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[664995,664997], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[665399,665401], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[665653,665656], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[665963,665966], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[668823,668826], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[669664,669666], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[669845,669849], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[670135,670138], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[670156,670158], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[670633,670636], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[673055,673057], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[673503,673506], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[674149,674152], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[674373,674377], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[677255,677257], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[679100,679102], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[679518,679520], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[679724,679726], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[679893,679896], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[680158,680162], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[680620,680622], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[680848,680852], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[681118,681120], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[681732,681734], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[683040,683042], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[685174,685177], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[686409,686411], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[686602,686605], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[686627,686629], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[687183,687185], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[688205,688207], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[688259,688261], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[691166,691168], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[691264,691266], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[692094,692096], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[692198,692200], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[693348,693350], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[693684,693686], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[693760,693762], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[693794,693796], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[694220,694222], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[696231,696233], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[696959,696961], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[699053,699055], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[699664,699667], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[700317,700319], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[700855,700857], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[700999,701001], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[703138,703140], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[703368,703370], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[703632,703634], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[703890,703892], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[704144,704146], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[704711,704714], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[704870,704874], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[705502,705504], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[705632,705634], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[705806,705809], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[706961,706964], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[707258,707260], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[707752,707755], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[709945,709947], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[710549,710551], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[710587,710589], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[710701,710704], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[711135,711138], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[711407,711409], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[712467,712469], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[713554,713556], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[714352,714354], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[715526,715528], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[715866,715868], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[716122,716124], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[716254,716256], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[716287,716290], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[716313,716316], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[717834,717836], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[717864,717867], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[718438,718440], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[721359,721361], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[721909,721912], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[722049,722051], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[722071,722073], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[722810,722813], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[723906,723909], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[726504,726506], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[727692,727694], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[728226,728228], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[728954,728956], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[729336,729338], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[730118,730120], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[732965,732968], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[733075,733079], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[734099,734101], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[734145,734147], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[734473,734477], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[734971,734973], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[735327,735329], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[736112,736115], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[739486,739488], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[740812,740814], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[741920,741923], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[743825,743827], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[744977,744979], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[745337,745339], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[745608,745611], 
+ possible violation of Rossers rule
+Partitio n depth reached in 11 Gram block[746

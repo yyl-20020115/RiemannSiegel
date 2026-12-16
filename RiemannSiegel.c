@@ -4,8 +4,8 @@ int se_main();
 
 int main()
 {
-	se_main();
 	cr_main();
+	se_main();
 	tm_main();
 
 	return 0;

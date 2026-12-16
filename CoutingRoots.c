@@ -40,7 +40,7 @@ int cr_main()
     int gblock_start;						/* current Gram block lower index */
     int gblock_end;							/* current Gram block upper index */
     int gblock_roots;						   /* roots in current Gram block */
-    int tot_gblocks;							  /* tota l Gram blocks found */
+    int tot_gblocks;							   /* total Gram blocks found */
     int tot_gblock_roots;					  /* total Gram block roots found */
     int l_gblock_start;					    /* longest Gram block lef t index */
     int l_gblock_end;						/* longest Gram block right index */
@@ -73,7 +73,7 @@ int cr_main()
                     ++gpt_indx;	                       /* index of block.. . */
                     gblock_end = gpt_indx;	              /* test succeeding */
                     gblock_roots =                            /* Gram points */
-                    gramblock(gblock_start, gblock_end, /* unti l Gram's Law */
+                    gramblock(gblock_start, gblock_end,  /* until Gram's Law */
                         results_file);	                       /* once again */
                 ++tot_gblocks;                              /* satisfied.. . */
                 tot_gblock_roots += gblock_roots;          /* identify right */
@@ -99,7 +99,7 @@ int cr_main()
         " blocks found is %d\n",                            /* ...total Gram */
         tot_gblocks);                                             /* blocks, */
     fprintf(results_file, "Total number of roots"                         /* */
-        " i n these %d Gram blocks is %d\n",            /* ...total roots in */
+        " in these %d Gram blocks is %d\n",            /* ...total roots in */
         tot_gblocks, tot_gblock_roots);                      /* Gram blocks, */
     fprintf(results_file, "Longest Gram block"                            /* */
         " found is [%d, %d]\n",                           /* ...longest Gram */

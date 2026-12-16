@@ -340,7 +340,7 @@ int gramblock(int n, int m, FILE* outfile)
 	if (num < (m - n))
 	{
 		fprintf(outfile,
-			"Partitio n depth reached in "
+			"Partition depth reached in "
 			"11 Gram block[%d,%d], \n"
 			" possible violation of"
 			" Rossers rule\n", n, m);
