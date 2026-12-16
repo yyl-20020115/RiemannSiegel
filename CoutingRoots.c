@@ -1,13 +1,13 @@
 /****************************************#**************************************
 *																			   *
-* Program to verif y the Riemann hypothesis up to Gram point END. The		   *
-* main routine uses the Riemann-Siegel formula f o r fast evaluation of		   *
+* Program to verify the Riemann hypothesis up to Gram point END. The		   *
+* main routine uses the Riemann-Siegel formula for fast evaluation of		   *
 * the zeta function.														   *
 *																			   *
 * This program counts the number of zeros of the Riemann zeta function		   *
 * between Gram points BEGIN and END. The program establishes the			   *
 * existence of a zero with complete certainty, and thus produces a lower	   *
-* bound on the number of zeros i n the search range. There i s the			   *
+* bound on the number of zeros in the search range. There is the			   *
 * possibilit y that a zero will be missed i n the case where |Z(t)| is         *
 * less than the error tolerance, and hence the sign of Z(t) cannot be		   *
 * determined with certainty. In these situations, a warning is written		   *
@@ -15,7 +15,7 @@
 * examined with more accuracy.												   *
 *																			   *
 * Output to the RESULTFILE consists of the count of roots found, the		   *
-* number of Gram blocks found, the tota l number of roots within these		   *
+* number of Gram blocks found, the total number of roots within these		   *
 * Gram blocks, and the longest and shortest Gram blocks found.				   *
 *																			   *
 *******************************************************************************/
