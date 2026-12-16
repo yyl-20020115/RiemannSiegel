@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="RiemannSiegel.vcxproj" />
+  <Project Path="RiemannSiegel.vcxproj" Id="db110796-3c9a-4d4f-a320-e922a26140cb" />
 </Solution>
